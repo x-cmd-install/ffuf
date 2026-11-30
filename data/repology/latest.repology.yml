@@ -1,10 +1,143 @@
-- repo: homebrew
+- repo: nix_unstable
   srcname: ffuf
   visiblename: ffuf
   version: 2.3.0
   origversion: null
   status: newest
-  summary: Fast web fuzzer written in Go
+  summary: Tool for web fuzzing
+  maintainers:
+    - mail@fabian-affolter.ch
+  licenses:
+    - MIT
+- repo: pardus_21
+  subrepo: main
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 1.1.0
+  origversion: 1.1.0-1
+  status: outdated
+  maintainers:
+    - pedro@loami.eng.br
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.3.0
+  origversion: 2.3.0-1parrot1
+  status: newest
+  maintainers:
+    - team@parrotsec.org
+    - maycon.cmoreira@protonmail.com
+  categories:
+    - web
+- repo: parrot
+  subrepo: parrot/main
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.3.0
+  origversion: 2.3.0-1parrot1
+  status: newest
+  maintainers:
+    - team@parrotsec.org
+    - maycon.cmoreira@protonmail.com
+  categories:
+    - web
+- repo: pkgsrc_2026_2
+  srcname: www/go-ffuf
+  binname: go-ffuf
+  visiblename: www/go-ffuf
+  version: 1.2.1
+  origversion: 1.2.1nb57
+  status: outdated
+  summary: Fast web fuzzer
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+- repo: pkgsrc_2026_3
+  srcname: www/go-ffuf
+  binname: go-ffuf
+  visiblename: www/go-ffuf
+  version: 1.2.1
+  origversion: 1.2.1nb63
+  status: outdated
+  summary: Fast web fuzzer
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+- repo: pkgsrc_current
+  srcname: www/go-ffuf
+  binname: go-ffuf
+  visiblename: www/go-ffuf
+  version: 1.2.1
+  origversion: 1.2.1nb64
+  status: outdated
+  summary: Fast web fuzzer
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 1.1.0
+  origversion: 1.1.0-1
+  status: outdated
+  maintainers:
+    - pedro@loami.eng.br
+  categories:
+    - devel
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-1
+  status: outdated
+  maintainers:
+    - andrade@debian.org
+  categories:
+    - golang
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 1.1.0
+  origversion: 1.1.0-1
+  status: outdated
+  maintainers:
+    - pedro@loami.eng.br
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-1
+  status: outdated
+  maintainers:
+    - andrade@debian.org
+  categories:
+    - misc
 - repo: raspbian_testing
   subrepo: main
   srcname: ffuf
@@ -18,123 +151,192 @@
     - andrade@debian.org
   categories:
     - misc
-- repo: alpine_3_22
-  subrepo: community
+- repo: scoop
+  subrepo: main
+  binname: ffuf
+  visiblename: ffuf
+  version: 2.3.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-1ubuntu0.24.04.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-1
+  status: outdated
+  maintainers:
+    - andrade@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-1
+  status: outdated
+  maintainers:
+    - andrade@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-1build1
+  status: outdated
+  maintainers:
+    - andrade@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: newest
+  maintainers:
+    - andrade@debian.org
+  categories:
+    - universe/misc
+- repo: void_x86_64
+  subrepo: x86_64
   srcname: ffuf
   binname: ffuf
   visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-r17
-  status: outdated
-  summary: fast web fuzzer written in Go
+  version: 2.3.0
+  origversion: 2.3.0_1
+  status: newest
+  summary: Fast web fuzzer
   maintainers:
-    - alpine@ptrcnull.me
+    - abenson+void@gmail.com
   licenses:
     - MIT
-- repo: alpine_3_18
-  subrepo: community
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: ffuf
-  binname: ffuf
+  binnames:
+    - ffuf
   visiblename: ffuf
-  version: 2.0.0
-  origversion: 2.0.0-r9
+  version: 1.1.0
+  origversion: 1.1.0-1
   status: outdated
-  summary: fast web fuzzer written in Go
   maintainers:
-    - mxkrsv@disroot.org
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
+    - pedro@loami.eng.br
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: ffuf
-  binname: ffuf-doc
-  visiblename: ffuf-doc
-  version: 2.0.0
-  origversion: 2.0.0-r9
-  status: outdated
-  summary: fast web fuzzer written in Go (documentation)
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: newest
   maintainers:
-    - mxkrsv@disroot.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
+    - andrade@debian.org
+  categories:
+    - misc
+- repo: nix_stable_25_05
   srcname: ffuf
-  binname: ffuf
   visiblename: ffuf
   version: 2.1.0
-  origversion: 2.1.0-r5
+  origversion: null
   status: outdated
-  summary: fast web fuzzer written in Go
+  summary: Tool for web fuzzing
   maintainers:
-    - alpine@ptrcnull.me
+    - mail@fabian-affolter.ch
   licenses:
     - MIT
-- repo: alpine_3_19
-  subrepo: community
+- repo: nix_stable_25_11
   srcname: ffuf
-  binname: ffuf-doc
-  visiblename: ffuf-doc
-  version: 2.1.0
-  origversion: 2.1.0-r5
-  status: outdated
-  summary: fast web fuzzer written in Go (documentation)
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: ffuf
-  binname: ffuf
   visiblename: ffuf
   version: 2.1.0
-  origversion: 2.1.0-r7
+  origversion: null
   status: outdated
-  summary: fast web fuzzer written in Go
+  summary: Tool for web fuzzing
   maintainers:
-    - alpine@ptrcnull.me
+    - mail@fabian-affolter.ch
   licenses:
     - MIT
-- repo: alpine_3_20
-  subrepo: community
+- repo: ubuntu_25_10
+  subrepo: questing/universe
   srcname: ffuf
-  binname: ffuf-doc
-  visiblename: ffuf-doc
-  version: 2.1.0
-  origversion: 2.1.0-r7
-  status: outdated
-  summary: fast web fuzzer written in Go (documentation)
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: ffuf
-  binname: ffuf
+  binnames:
+    - ffuf
   visiblename: ffuf
   version: 2.1.0
-  origversion: 2.1.0-r12
+  origversion: 2.1.0-1
   status: outdated
-  summary: fast web fuzzer written in Go
   maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
+    - andrade@debian.org
+  categories:
+    - universe/misc
+- repo: fedora_39
+  subrepo: release
   srcname: ffuf
-  binname: ffuf-doc
-  visiblename: ffuf-doc
-  version: 2.1.0
-  origversion: 2.1.0-r12
+  binnames:
+    - ffuf
+    - golang-github-ffuf-devel
+  visiblename: ffuf
+  version: 1.0.2
+  origversion: 1.0.2-10.fc39
   status: outdated
-  summary: fast web fuzzer written in Go (documentation)
-  maintainers:
-    - alpine@ptrcnull.me
+  summary: Fast web fuzzer written in Go
   licenses:
     - MIT
+  categories:
+    - Unspecified
+- repo: slackbuilds
+  srcname: network/ffuf
+  visiblename: network/ffuf
+  version: 2.3.0
+  origversion: null
+  status: newest
+  maintainers:
+    - danix@danix.xyz
+  categories:
+    - network
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: ffuf
+  binnames:
+    - ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-1build1
+  status: outdated
+  maintainers:
+    - andrade@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: ffuf
@@ -148,6 +350,149 @@
     - pedro@loami.eng.br
   categories:
     - universe/misc
+- repo: fedora_40
+  subrepo: release
+  srcname: ffuf
+  binnames:
+    - ffuf
+    - golang-github-ffuf-devel
+  visiblename: ffuf
+  version: 1.0.2
+  origversion: 1.0.2-13.fc40
+  status: outdated
+  summary: Fast web fuzzer written in Go
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: alpine_3_18
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf
+  visiblename: ffuf
+  version: 2.0.0
+  origversion: 2.0.0-r9
+  status: outdated
+  summary: fast web fuzzer written in Go
+  maintainers:
+    - mxkrsv@disroot.org
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf-doc
+  visiblename: ffuf-doc
+  version: 2.0.0
+  origversion: 2.0.0-r9
+  status: outdated
+  summary: fast web fuzzer written in Go (documentation)
+  maintainers:
+    - mxkrsv@disroot.org
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: null
+  status: outdated
+  summary: Tool for web fuzzing
+  maintainers:
+    - mail@fabian-affolter.ch
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-r5
+  status: outdated
+  summary: fast web fuzzer written in Go
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf-doc
+  visiblename: ffuf-doc
+  version: 2.1.0
+  origversion: 2.1.0-r5
+  status: outdated
+  summary: fast web fuzzer written in Go (documentation)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-r7
+  status: outdated
+  summary: fast web fuzzer written in Go
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf-doc
+  visiblename: ffuf-doc
+  version: 2.1.0
+  origversion: 2.1.0-r7
+  status: outdated
+  summary: fast web fuzzer written in Go (documentation)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-r12
+  status: outdated
+  summary: fast web fuzzer written in Go
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf-doc
+  visiblename: ffuf-doc
+  version: 2.1.0
+  origversion: 2.1.0-r12
+  status: outdated
+  summary: fast web fuzzer written in Go (documentation)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: ffuf
+  binname: ffuf
+  visiblename: ffuf
+  version: 2.1.0
+  origversion: 2.1.0-r17
+  status: outdated
+  summary: fast web fuzzer written in Go
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
 - repo: alpine_3_22
   subrepo: community
   srcname: ffuf
@@ -395,62 +740,6 @@
     - andrade@debian.org
   categories:
     - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 1.1.0
-  origversion: 1.1.0-1
-  status: outdated
-  maintainers:
-    - pedro@loami.eng.br
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.3.0
-  origversion: 2.3.0-1
-  status: newest
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - misc
-- repo: fedora_39
-  subrepo: release
-  srcname: ffuf
-  binnames:
-    - ffuf
-    - golang-github-ffuf-devel
-  visiblename: ffuf
-  version: 1.0.2
-  origversion: 1.0.2-10.fc39
-  status: outdated
-  summary: Fast web fuzzer written in Go
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: ffuf
-  binnames:
-    - ffuf
-    - golang-github-ffuf-devel
-  visiblename: ffuf
-  version: 1.0.2
-  origversion: 1.0.2-13.fc40
-  status: outdated
-  summary: Fast web fuzzer written in Go
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_41
   subrepo: release
   srcname: ffuf
@@ -580,6 +869,13 @@
 - repo: homebrew
   srcname: ffuf
   visiblename: ffuf
+  version: 2.3.0
+  origversion: null
+  status: newest
+  summary: Fast web fuzzer written in Go
+- repo: homebrew
+  srcname: ffuf
+  visiblename: ffuf
   version: HEAD
   origversion: null
   status: rolling
@@ -622,39 +918,6 @@
     - mail@fabian-affolter.ch
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: null
-  status: outdated
-  summary: Tool for web fuzzing
-  maintainers:
-    - mail@fabian-affolter.ch
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: null
-  status: outdated
-  summary: Tool for web fuzzing
-  maintainers:
-    - mail@fabian-affolter.ch
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: null
-  status: outdated
-  summary: Tool for web fuzzing
-  maintainers:
-    - mail@fabian-affolter.ch
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: ffuf
   visiblename: ffuf
@@ -664,268 +927,5 @@
   summary: Tool for web fuzzing
   maintainers:
     - mail@fabian-affolter.ch
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: ffuf
-  visiblename: ffuf
-  version: 2.3.0
-  origversion: null
-  status: newest
-  summary: Tool for web fuzzing
-  maintainers:
-    - mail@fabian-affolter.ch
-  licenses:
-    - MIT
-- repo: pardus_21
-  subrepo: main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 1.1.0
-  origversion: 1.1.0-1
-  status: outdated
-  maintainers:
-    - pedro@loami.eng.br
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.2.1
-  origversion: 2.2.1-1parrot1
-  status: outdated
-  maintainers:
-    - team@parrotsec.org
-    - maycon.cmoreira@protonmail.com
-  categories:
-    - web
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.2.1
-  origversion: 2.2.1-1parrot1
-  status: outdated
-  maintainers:
-    - team@parrotsec.org
-    - maycon.cmoreira@protonmail.com
-  categories:
-    - web
-- repo: pkgsrc_2026_2
-  srcname: www/go-ffuf
-  binname: go-ffuf
-  visiblename: www/go-ffuf
-  version: 1.2.1
-  origversion: 1.2.1nb57
-  status: outdated
-  summary: Fast web fuzzer
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-- repo: pkgsrc_2026_3
-  srcname: www/go-ffuf
-  binname: go-ffuf
-  visiblename: www/go-ffuf
-  version: 1.2.1
-  origversion: 1.2.1nb63
-  status: outdated
-  summary: Fast web fuzzer
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-- repo: pkgsrc_current
-  srcname: www/go-ffuf
-  binname: go-ffuf
-  visiblename: www/go-ffuf
-  version: 1.2.1
-  origversion: 1.2.1nb64
-  status: outdated
-  summary: Fast web fuzzer
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 1.1.0
-  origversion: 1.1.0-1
-  status: outdated
-  maintainers:
-    - pedro@loami.eng.br
-  categories:
-    - devel
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-1
-  status: outdated
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - golang
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 1.1.0
-  origversion: 1.1.0-1
-  status: outdated
-  maintainers:
-    - pedro@loami.eng.br
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-1
-  status: outdated
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - misc
-- repo: scoop
-  subrepo: main
-  binname: ffuf
-  visiblename: ffuf
-  version: 2.3.0
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
-- repo: slackbuilds
-  srcname: network/ffuf
-  visiblename: network/ffuf
-  version: 2.3.0
-  origversion: null
-  status: newest
-  maintainers:
-    - danix@danix.xyz
-  categories:
-    - network
-- repo: ubuntu_24_04
-  subrepo: noble-updates/universe
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-1ubuntu0.24.04.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-1
-  status: outdated
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-1
-  status: outdated
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-1
-  status: outdated
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-1build1
-  status: outdated
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.1.0
-  origversion: 2.1.0-1build1
-  status: outdated
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: ffuf
-  binnames:
-    - ffuf
-  visiblename: ffuf
-  version: 2.3.0
-  origversion: 2.3.0-1
-  status: newest
-  maintainers:
-    - andrade@debian.org
-  categories:
-    - universe/misc
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: ffuf
-  binname: ffuf
-  visiblename: ffuf
-  version: 2.3.0
-  origversion: 2.3.0_1
-  status: newest
-  summary: Fast web fuzzer
-  maintainers:
-    - abenson+void@gmail.com
   licenses:
     - MIT
