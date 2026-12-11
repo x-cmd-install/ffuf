@@ -44,22 +44,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,189 · **Forks**: 1,652 · **Open issues**: 554 · **Contributors**: 53
+- **Stars**: 17,199 · **Forks**: 1,652 · **Open issues**: 554 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 242 · **Open PRs**: 79 · **Closed issues**: 390 · **Open issues**: 164 · **Commits**: 285
+- **Releases**: 28 · **Merged PRs**: 242 · **Open PRs**: 80 · **Closed issues**: 390 · **Open issues**: 164 · **Commits**: 285
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 14 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 5 | 20 | 1 | 2 | 5 |
-| last180d | 2026-06-13 | 3 | 31 | 25 | 4 | 5 | 32 |
-| 360d | 2025-12-15 | 3 | 31 | 33 | 6 | 10 | 32 |
-| last720d | 2024-12-20 | 3 | 32 | 49 | 16 | 24 | 35 |
+| 30d | 2026-11-11 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 15 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 5 | 21 | 1 | 2 | 5 |
+| last180d | 2026-06-14 | 3 | 31 | 26 | 4 | 5 | 32 |
+| 360d | 2025-12-16 | 3 | 31 | 34 | 6 | 10 | 32 |
+| last720d | 2024-12-21 | 3 | 32 | 50 | 16 | 24 | 35 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for ffuf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:24:21Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:48:18Z._
