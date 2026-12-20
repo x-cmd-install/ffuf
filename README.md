@@ -44,7 +44,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,238 · **Forks**: 1,648 · **Open issues**: 554 · **Contributors**: 53
+- **Stars**: 17,243 · **Forks**: 1,647 · **Open issues**: 554 · **Contributors**: 53
 
 ## Totals (cumulative)
 
@@ -54,12 +54,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 16 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 0 | 5 | 22 | 0 | 2 | 5 |
-| last180d | 2026-06-22 | 3 | 31 | 27 | 4 | 5 | 32 |
-| 360d | 2025-12-24 | 3 | 31 | 35 | 6 | 10 | 32 |
-| last720d | 2024-12-29 | 3 | 32 | 51 | 16 | 23 | 35 |
+| 30d | 2026-11-20 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 16 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 5 | 22 | 0 | 2 | 5 |
+| last180d | 2026-06-23 | 3 | 31 | 27 | 3 | 5 | 32 |
+| 360d | 2025-12-25 | 3 | 31 | 35 | 6 | 10 | 32 |
+| last720d | 2024-12-30 | 3 | 32 | 51 | 16 | 23 | 35 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for ffuf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:40:33Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:30:41Z._
